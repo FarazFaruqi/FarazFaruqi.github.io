@@ -37,8 +37,33 @@
 
             <section class="publications-section">
                 <p class="section-intro">For a full overview of my publications, visit my <a href="https://scholar.google.com/citations?user=n-9S_B4AAAAJ&hl=en" class="social-link">Google Scholar</a> page.</p>
-                <br>
-                <br>
+
+                <section class="featured-publications" aria-labelledby="featured-publications-title">
+                    <h2 id="featured-publications-title" class="featured-publications-title">Featured work</h2>
+                    <div class="featured-publications-grid">
+                        <a class="featured-publication" href="https://hcie.csail.mit.edu/research/instructmesh/instructmesh.html" target="_blank" rel="noopener noreferrer">
+                            <img src="img/instructmesh_teaser.png" alt="Selective refinement of a generated 3D model with InstructMesh" class="featured-publication-image">
+                            <span class="featured-publication-venue">ACM UIST 2026</span>
+                            <h3>InstructMesh</h3>
+                            <p>Repair AI-generated 3D models for fabrication through targeted edits.</p>
+                            <span class="featured-publication-link">View project <span aria-hidden="true">↗</span></span>
+                        </a>
+                        <a class="featured-publication" href="https://hcie.csail.mit.edu/research/mechstyle/mechstyle.html" target="_blank" rel="noopener noreferrer">
+                            <img src="img/mechstyle.png" alt="MechStyle stylized 3D model designed with mechanical simulation" class="featured-publication-image">
+                            <span class="featured-publication-venue">ACM SCF 2025</span>
+                            <h3>MechStyle</h3>
+                            <p>Combine generative AI and mechanical simulation to make stylized 3D models structurally viable.</p>
+                            <span class="featured-publication-link">View project <span aria-hidden="true">↗</span></span>
+                        </a>
+                        <a class="featured-publication" href="https://hcie.csail.mit.edu/research/tactstyle/tactstyle.html" target="_blank" rel="noopener noreferrer">
+                            <img src="img/tactstyle.png" alt="TactStyle tactile textures generated from visual images" class="featured-publication-image">
+                            <span class="featured-publication-venue">ACM CHI 2025</span>
+                            <h3>TactStyle</h3>
+                            <p>Turn visual images into tactile textures for 3D printing with generative AI.</p>
+                            <span class="featured-publication-link">View project <span aria-hidden="true">↗</span></span>
+                        </a>
+                    </div>
+                </section>
                 
                 <!-- 3D Generative AI with Physical Constraints -->
                 <div class="publication-topic-section">
@@ -46,8 +71,46 @@
                         <span class="topic-title-text">3D Generative AI with Physical Constraints</span>
                         <i class="fas fa-chevron-down topic-chevron"></i>
                     </h2>
-                    <p class="topic-description">I develop generative AI systems that integrate physical constraints—such as structural integrity, mechanical behavior, and material properties—into 3D model generation. My work bridges the gap between visually compelling AI-generated models and physically functional objects that can be successfully manufactured and used in the real world.</p>
+                    <p class="topic-description">Generative 3D design that accounts for mechanical behavior, material properties, and fabrication.</p>
                     <div class="publications-list topic-content collapsed">
+                        <div class="publication-item">
+                            <div class="publication-content">
+                                <div class="publication-image-container">
+                                    <img src="img/instructmesh_teaser.png" alt="InstructMesh selective 3D model refinement teaser" class="publication-image">
+                                </div>
+                                <div class="publication-details">
+                                    <h3 class="publication-title">InstructMesh: Selective Refinement of Generative 3D Models for Fabrication</h3>
+                                    <p class="publication-authors"><strong>Faraz Faruqi</strong>, Ahmed Katary, Demircan Tas, Theresa Hradilak, Ning Zhang, Jiaji Li, Fabian Manhardt, Martin Nisser, Vrushank Phadnis, Ruofei Du, Federico Tombari, Megan Hofmann, Stefanie Mueller</p>
+                                    <p class="publication-venue"><strong>ACM UIST 2026</strong></p>
+                                    <p class="publication-summary">An interactive tool for repairing fabrication issues in AI-generated 3D models. Users select a region and describe a targeted change, such as opening a void or adjusting thickness.</p>
+                                    <div class="publication-links">
+                                        <a href="https://arxiv.org/abs/2608.28534" class="pub-link pub-link-arxiv" target="_blank" rel="noopener noreferrer">Paper</a>
+                                        <a href="https://hcie.csail.mit.edu/research/instructmesh/instructmesh.html" class="pub-link pub-link-poster" target="_blank" rel="noopener noreferrer">Project Page</a>
+                                        <a href="https://www.youtube.com/watch?v=QdcOM_WNavY" class="pub-link pub-link-video" target="_blank" rel="noopener noreferrer">ACM UIST Talk</a>
+                                        <a href="https://www.youtube.com/watch?v=CYf9aR0sVf0" class="pub-link pub-link-video" target="_blank" rel="noopener noreferrer">Video</a>
+                                        <a href="https://dl.acm.org/doi/10.1145/3830398.3830647" class="pub-link pub-link-doi" target="_blank" rel="noopener noreferrer">DOI</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="publication-item">
+                            <div class="publication-content">
+                                <div class="publication-image-container">
+                                    <img src="img/vis2touch-thumbnail.png" alt="Vis2Touch tactile art thumbnail" class="publication-image">
+                                </div>
+                                <div class="publication-details">
+                                    <h3 class="publication-title">Vis2Touch: Perceptually Grounded 3D Printing of Visual Art With AI-Driven Depth and Texture Estimation</h3>
+                                    <p class="publication-authors"><strong>Faraz Faruqi</strong>, Azfar Sulaiman, Joshua Yin, Donald Degraen, Martin Nisser</p>
+                                    <p class="publication-venue"><strong>IEEE Transactions on Haptics 2026</strong></p>
+                                    <p class="publication-summary">Transforms images into colored, textured tactile reliefs by combining estimated depth with generated surface texture, informed by studies of how people perceive depth through touch.</p>
+                                    <div class="publication-links">
+                                        <a href="https://doi.org/10.1109/TOH.2026.3717908" class="pub-link pub-link-doi" target="_blank" rel="noopener noreferrer">DOI</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
                         <div class="publication-item">
                             <div class="publication-content">
                                 <div class="publication-image-container">
@@ -60,6 +123,7 @@
                                     <p class="publication-summary">We present MechStyle, a system that integrates mechanical simulation into generative 3D workflows to create objects that are both visually compelling and physically functional. By combining generative AI with finite element analysis, users can generate stylized 3D models that maintain structural integrity and can be successfully 3D printed.</p>
                                     <div class="publication-links">
                                         <a href="https://arxiv.org/pdf/2509.20571" class="pub-link pub-link-paper" target="_blank" rel="noopener noreferrer">PDF</a>
+                                        <a href="https://hcie.csail.mit.edu/research/mechstyle/mechstyle.html" class="pub-link pub-link-poster" target="_blank" rel="noopener noreferrer">Project Page</a>
                                         <a href="https://youtu.be/3BEZYZ86DNQ?si=QXKYOJNn4c9Ek1r5" class="pub-link pub-link-video" target="_blank" rel="noopener noreferrer">Video</a>
                                         <a href="https://dl.acm.org/doi/10.1145/3745778.3766655" class="pub-link pub-link-doi" target="_blank" rel="noopener noreferrer">DOI</a>
                                     </div>
@@ -75,7 +139,7 @@
                                 <div class="publication-details">
                                     <h3 class="publication-title">TactStyle: Generating Tactile Textures with Generative AI for Digital Fabrication</h3>
                                     <p class="publication-authors"><strong>Faraz Faruqi</strong>, Maxine Perroni-Scharf, Jaskaran Singh Walia, Yunyi Zhu, Shuyue Feng, Donald Degraen, Stefanie Mueller</p>
-                                    <p class="publication-venue"><strong>CHI 2025</strong></p>
+                                    <p class="publication-venue"><strong>ACM CHI 2025</strong></p>
                                     <p class="publication-summary">TactStyle enables users to generate tactile textures from visual images using generative AI, transforming 2D images into 3D printable tactile reliefs. The system encodes texture and depth information, making visual content accessible through touch for blind and low-vision users.</p>
                                     <div class="publication-links">
                                         <a href="https://groups.csail.mit.edu/hcie/files/research-projects/tactstyle/tactstyle.pdf" class="pub-link pub-link-paper" target="_blank" rel="noopener noreferrer">PDF</a>
@@ -95,7 +159,7 @@
                                 <div class="publication-details">
                                     <h3 class="publication-title">Style2Fab: Functionality-Aware Segmentation for Fabricating Personalized 3D Models with Generative AI</h3>
                                     <p class="publication-authors"><strong><em>Faraz Faruqi</em></strong>, Ahmed Katary, Tarik Hasic, Amira Abdel-Rahman, Nayeemur Rahman, Leandra Tejedor, Mackenzie Leake, Megan Hofmann, Stefanie Mueller</p>
-                                    <p class="publication-venue"><strong>UIST 2023</strong></p>
+                                    <p class="publication-venue"><strong>ACM UIST 2023</strong></p>
                                     <p class="publication-summary">Style2Fab enables users to personalize 3D models generated by AI while preserving their functional properties. The system uses functionality-aware segmentation to separate stylistic and functional regions, allowing users to modify aesthetics without compromising structural integrity.</p>
                                     <div class="publication-links">
                                         <a href="https://groups.csail.mit.edu/hcie/files/research-projects/style2fab/style2fab.pdf" class="pub-link pub-link-paper" target="_blank" rel="noopener noreferrer">PDF</a>
@@ -115,7 +179,7 @@
                                 <div class="publication-details">
                                     <h3 class="publication-title">Text2Texture: Generating 3D-Printed Models with Textures based on Text and Image Prompts</h3>
                                     <p class="publication-authors">Joshua Yin, <strong>Faraz Faruqi</strong>, Martin Nisser</p>
-                                    <p class="publication-venue"><strong>UIST 2025</strong> (Adjunct Proceedings)</p>
+                                    <p class="publication-venue"><strong>ACM UIST 2025</strong> (Adjunct Proceedings)</p>
                                     <p class="publication-summary">Text2Texture is a webtool that converts 2D color images / paintings into textured 3D models, allowing users to create tactile 3D models from their favorite artworks. The system extracts depth information using a monocular estimator and local texture information using a stable diffusion model, superimposing macro- and micro-scale geometries to produce composite 3D models with color, depth, and texture.</p>
                                     <div class="publication-links">
                                         <a href="https://dl.acm.org/doi/pdf/10.1145/3746058.3758373" class="pub-link pub-link-paper" target="_blank" rel="noopener noreferrer">PDF</a>
@@ -129,71 +193,33 @@
                     </div>
                 </div>
 
-                <!-- Accessibility & Inclusive Design -->
-                <div class="publication-topic-section">
-                    <h2 class="publication-topic-title collapsed" onclick="toggleTopic(this)">
-                        <span class="topic-title-text">Accessibility & Inclusive Design</span>
-                        <i class="fas fa-chevron-down topic-chevron"></i>
-                    </h2>
-                    <p class="topic-description">I create accessible design tools and systems that enable users with visual impairments to participate in 3D design and fabrication. My work focuses on making digital fabrication more inclusive through AI-assisted interfaces and tactile representations of visual content.</p>
-                    <div class="publications-list topic-content collapsed">
-                        <div class="publication-item">
-                            <div class="publication-content">
-                                <div class="publication-image-container">
-                                    <img src="img/a11yshape.png" alt="A11yShape thumbnail" class="publication-image">
-                                </div>
-                                <div class="publication-details">
-                                    <h3 class="publication-title">A11yShape: AI-Assisted 3-D Modeling for Blind and Low-Vision Programmers</h3>
-                                    <p class="publication-authors">Zhuohao Zhang, Haichang Li, Chun Meng Yu, <strong>Faraz Faruqi</strong>, Junan Xie, Gene SH Kim, Mingming Fan, Angus Forbes, Jacob O Wobbrock, Anhong Guo, Liang He</p>
-                                    <p class="publication-venue"><strong>ASSETS 2025</strong></p>
-                                    <p class="publication-summary">A11yShape is an AI-assisted 3D modeling system designed for blind and low-vision programmers. The system enables users to create and manipulate 3D models through accessible interfaces, making 3D design and fabrication more inclusive for users with visual impairments.</p>
-                                    <div class="publication-links">
-                                        <a href="https://dl.acm.org/doi/10.1145/3649954" class="pub-link pub-link-paper" target="_blank" rel="noopener noreferrer">PDF</a>
-                                        <a href="https://dl.acm.org/doi/10.1145/3649954" class="pub-link pub-link-doi" target="_blank" rel="noopener noreferrer">DOI</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Mixed Reality & Interactivity -->
-                <div class="publication-topic-section">
-                    <h2 class="publication-topic-title collapsed" onclick="toggleTopic(this)">
-                        <span class="topic-title-text">Mixed Reality & 3D Design with AI</span>
-                        <i class="fas fa-chevron-down topic-chevron"></i>
-                    </h2>
-                    <p class="topic-description">I explore how to capture and reconstruct the interactivity of physical objects in mixed reality environments. My work enables users to preserve and interact with meaningful personal items digitally, creating rich mixed reality experiences that maintain both the appearance and functional behaviors of physical artifacts.</p>
-                    <div class="publications-list topic-content collapsed">
-                        <div class="publication-item">
-                            <div class="publication-content">
-                                <div class="publication-image-container">
-                                    <img src="img/inte-recon.png" alt="InteRecon thumbnail" class="publication-image">
-                                </div>
-                                <div class="publication-details">
-                                    <h3 class="publication-title">InteRecon: Towards Reconstructing Interactivity of Personal Memorable Items in Mixed Reality</h3>
-                                    <p class="publication-authors">Zisu Li, Jiawei Li, Zeyu Xiong, Shumeng Zhang, <strong>Faraz Faruqi</strong>, Stefanie Mueller, Chen Liang, Xiaojuan Ma, Mingming Fan*</p>
-                                    <p class="publication-venue"><strong>CHI 2025</strong></p>
-                                    <p class="publication-summary">InteRecon reconstructs the interactivity of personal memorable items in mixed reality, allowing users to preserve and interact with meaningful objects digitally. The system captures both the physical appearance and functional behaviors of objects, enabling rich mixed reality experiences with personal artifacts.</p>
-                                    <div class="publication-links">
-                                        <a href="https://dl.acm.org/doi/pdf/10.1145/3706598.3713882" class="pub-link pub-link-paper" target="_blank" rel="noopener noreferrer">PDF</a>
-                                        <a href="https://youtu.be/5OR7vwUmjJw?si=Gj83XdtsS23KhPbI" class="pub-link pub-link-video" target="_blank" rel="noopener noreferrer">Video</a>
-                                        <a href="https://dl.acm.org/doi/full/10.1145/3706598.3713882" class="pub-link pub-link-doi" target="_blank" rel="noopener noreferrer">DOI</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
                 <!-- Computational Fabrication & Tools -->
                 <div class="publication-topic-section">
                     <h2 class="publication-topic-title collapsed" onclick="toggleTopic(this)">
                         <span class="topic-title-text">Computational Design & Fabrication Tools</span>
                         <i class="fas fa-chevron-down topic-chevron"></i>
                     </h2>
-                    <p class="topic-description">I develop computational tools and systems that enhance the 3D printing and digital fabrication workflow. My work includes design toolkits for specialized fabrication processes, repository augmentation for better model discovery, novel printing technologies, and authentication systems for digital manufacturing.</p>
+                    <p class="topic-description">Tools that make 3D printing and specialized fabrication easier to plan, execute, and evaluate.</p>
                     <div class="publications-list topic-content collapsed">
+                        <div class="publication-item">
+                            <div class="publication-content">
+                                <div class="publication-image-container">
+                                    <img src="img/visiprint-thumbnail.png" alt="VisiPrint 3D print material preview thumbnail" class="publication-image">
+                                </div>
+                                <div class="publication-details">
+                                    <h3 class="publication-title">VisiPrint: Previewing 3D-Print Appearance from Real Material Samples</h3>
+                                    <p class="publication-authors">Maxine Perroni-Scharf, <strong>Faraz Faruqi</strong>, SooYeon Ahn, Raul Hernandez, Szymon Rusinkiewicz, William Freeman, Stefanie Mueller</p>
+                                    <p class="publication-venue"><strong>ACM CHI 2026</strong></p>
+                                    <p class="publication-summary">Previews how a 3D print will look using a screenshot from slicing software and a photo of the intended material, including color, gloss, translucency, and layer lines.</p>
+                                    <div class="publication-links">
+                                        <a href="https://maxineaps.github.io/visiprint-project-site/VisiPrint.pdf" class="pub-link pub-link-paper" target="_blank" rel="noopener noreferrer">PDF</a>
+                                        <a href="https://maxineaps.github.io/visiprint-project-site/" class="pub-link pub-link-poster" target="_blank" rel="noopener noreferrer">Project Page</a>
+                                        <a href="https://doi.org/10.1145/3772318.3790851" class="pub-link pub-link-doi" target="_blank" rel="noopener noreferrer">DOI</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
                         <div class="publication-item">
                             <div class="publication-content">
                                 <div class="publication-image-container">
@@ -222,7 +248,7 @@
                                 <div class="publication-details">
                                     <h3 class="publication-title">SliceHub: Augmenting Shared 3D Model Repositories with Slicing Results for 3D Printing</h3>
                                     <p class="publication-authors"><strong>Faraz Faruqi</strong>, Kenneth Friedman, Leon Cheng, Michael Wessely, Sriram Subramanian, Stefanie Mueller</p>
-                                    <p class="publication-venue"><strong>CHI 2022</strong> (Adjunct Proceedings)</p>
+                                    <p class="publication-venue"><strong>ACM CHI 2022</strong> (Adjunct Proceedings)</p>
                                     <p class="publication-summary">SliceHub augments shared 3D model repositories with slicing results, providing users with previews of how models will print before downloading. The system helps users identify printability issues and select appropriate models by showing slicing outcomes directly in the repository interface.</p>
                                     <div class="publication-links">
                                         <a href="http://groups.csail.mit.edu/hcie/files/research-projects/slicehub/2021-slicehub-paper.pdf" class="pub-link pub-link-paper" target="_blank" rel="noopener noreferrer">PDF</a>
@@ -242,7 +268,7 @@
                                 <div class="publication-details">
                                     <h3 class="publication-title">ChromoPrint: A Multi-Color 3D Printer Based on a Reprogrammable Photochromic Resin</h3>
                                     <p class="publication-authors">Isabel P. S. Qamar, Sabina W. Chen, Dimitri Tskhovrebadze, Paolo Boni, <strong>Faraz Faruqi</strong>, Michael Wessely, Stefanie Mueller</p>
-                                    <p class="publication-venue"><strong>CHI 2022</strong> (Adjunct Proceedings)</p>
+                                    <p class="publication-venue"><strong>ACM CHI 2022</strong> (Adjunct Proceedings)</p>
                                     <p class="publication-summary">ChromoPrint is a multi-color 3D printer that uses reprogrammable photochromic resin to create objects with dynamic color properties. The system enables post-printing color changes through selective UV exposure, allowing users to customize and recolor 3D printed objects after fabrication.</p>
                                     <div class="publication-links">
                                         <a href="https://groups.csail.mit.edu/hcie/files/research-projects/chromoprint/2022-CHI-Chromoprint-lbw.pdf" class="pub-link pub-link-paper" target="_blank" rel="noopener noreferrer">PDF</a>
@@ -262,7 +288,7 @@
                                 <div class="publication-details">
                                     <h3 class="publication-title">G-ID: Identifying 3D Prints Using Slicing Parameters</h3>
                                     <p class="publication-authors">Mustafa Doga Dogan, <strong>Faraz Faruqi</strong>, Andrew Day Churchill, Kenneth Friedman, Leon Cheng, Sriram Subramanian, Stefanie Mueller</p>
-                                    <p class="publication-venue"><strong>CHI 2020</strong></p>
+                                    <p class="publication-venue"><strong>ACM CHI 2020</strong></p>
                                     <p class="publication-summary">G-ID identifies 3D printed objects by analyzing their slicing parameters, creating a unique fingerprint based on the manufacturing process. The system enables authentication and tracking of 3D printed objects, addressing security and intellectual property concerns in digital fabrication.</p>
                                     <div class="publication-links">
                                         <a href="http://groups.csail.mit.edu/hcie/files/research-projects/G-ID/2020-CHI-GID-paper.pdf" class="pub-link pub-link-paper" target="_blank" rel="noopener noreferrer">PDF</a>
@@ -276,13 +302,77 @@
                     </div>
                 </div>
 
+                <!-- Mixed Reality & Interactivity -->
+                <div class="publication-topic-section">
+                    <h2 class="publication-topic-title collapsed" onclick="toggleTopic(this)">
+                        <span class="topic-title-text">Mixed Reality & 3D Design with AI</span>
+                        <i class="fas fa-chevron-down topic-chevron"></i>
+                    </h2>
+                    <p class="topic-description">XR and generative AI systems for composing and interacting with 3D objects in context.</p>
+                    <div class="publications-list topic-content collapsed">
+                        <div class="publication-item">
+                            <div class="publication-content">
+                                <div class="publication-image-container">
+                                    <img src="img/compos3d-thumbnail.jpeg" alt="Compos3D part-based 3D composition thumbnail" class="publication-image">
+                                </div>
+                                <div class="publication-details">
+                                    <h3 class="publication-title">Compos3D: Interactive Part-Based Composition for Creative Control in Generative 3D Models</h3>
+                                    <p class="publication-authors"><strong>Faraz Faruqi</strong>, Sean J. Liu, George Fitzmaurice, Justin Matejka</p>
+                                    <p class="publication-venue"><strong>arXiv preprint, 2026</strong></p>
+                                    <p class="publication-summary">Lets creators select parts from multiple generated 3D models, arrange them into a rough composition, and synthesize a coherent model that follows their design intent.</p>
+                                    <div class="publication-links">
+                                        <a href="https://arxiv.org/abs/2607.12193" class="pub-link pub-link-arxiv" target="_blank" rel="noopener noreferrer">Paper</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="publication-item">
+                            <div class="publication-content">
+                                <div class="publication-image-container">
+                                    <img src="img/mixr-thumbnail.jpeg" alt="MiXR in-situ 3D design thumbnail" class="publication-image">
+                                </div>
+                                <div class="publication-details">
+                                    <h3 class="publication-title">MiXR: Harvesting and Recomposing Geometry from Real-World Objects for In-Situ 3D Design</h3>
+                                    <p class="publication-authors"><strong>Faraz Faruqi</strong>, Demircan Tas, Arthur Caetano, Niccolò Meniconi, Oğuz Arslan, Misha Sra, Ruofei Du, Stefanie Mueller, Mustafa Doga Dogan</p>
+                                    <p class="publication-venue"><strong>arXiv preprint, 2026</strong> · Demonstration at ACM DIS 2026</p>
+                                    <p class="publication-summary">An XR system for collecting geometry from nearby objects, assembling selected parts in space, and using generative AI to refine the composition into a unified model.</p>
+                                    <div class="publication-links">
+                                        <a href="https://arxiv.org/abs/2605.09620" class="pub-link pub-link-arxiv" target="_blank" rel="noopener noreferrer">Paper</a>
+                                        <a href="https://doi.org/10.1145/3802974.3808035" class="pub-link pub-link-doi" target="_blank" rel="noopener noreferrer">Demo DOI</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="publication-item">
+                            <div class="publication-content">
+                                <div class="publication-image-container">
+                                    <img src="img/inte-recon.png" alt="InteRecon thumbnail" class="publication-image">
+                                </div>
+                                <div class="publication-details">
+                                    <h3 class="publication-title">InteRecon: Towards Reconstructing Interactivity of Personal Memorable Items in Mixed Reality</h3>
+                                    <p class="publication-authors">Zisu Li, Jiawei Li, Zeyu Xiong, Shumeng Zhang, <strong>Faraz Faruqi</strong>, Stefanie Mueller, Chen Liang, Xiaojuan Ma, Mingming Fan*</p>
+                                    <p class="publication-venue"><strong>ACM CHI 2025</strong></p>
+                                    <p class="publication-summary">InteRecon reconstructs the interactivity of personal memorable items in mixed reality, allowing users to preserve and interact with meaningful objects digitally. The system captures both the physical appearance and functional behaviors of objects, enabling rich mixed reality experiences with personal artifacts.</p>
+                                    <div class="publication-links">
+                                        <a href="https://dl.acm.org/doi/pdf/10.1145/3706598.3713882" class="pub-link pub-link-paper" target="_blank" rel="noopener noreferrer">PDF</a>
+                                        <a href="https://youtu.be/5OR7vwUmjJw?si=Gj83XdtsS23KhPbI" class="pub-link pub-link-video" target="_blank" rel="noopener noreferrer">Video</a>
+                                        <a href="https://dl.acm.org/doi/full/10.1145/3706598.3713882" class="pub-link pub-link-doi" target="_blank" rel="noopener noreferrer">DOI</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
                 <!-- Programmable Materials & Interfaces -->
                 <div class="publication-topic-section">
                     <h2 class="publication-topic-title collapsed" onclick="toggleTopic(this)">
                         <span class="topic-title-text">Programmable Materials & Interfaces</span>
                         <i class="fas fa-chevron-down topic-chevron"></i>
                     </h2>
-                    <p class="topic-description">I work with programmable materials, particularly magnetic pixels, to create reconfigurable physical interfaces and adaptive assembly systems. My research enables rapid prototyping of interactive interfaces and robotic systems that can dynamically change their behavior through material programming.</p>
+                    <p class="topic-description">Programmable magnetic materials for reconfigurable interfaces and selective self-assembly.</p>
                     <div class="publications-list topic-content collapsed">
                         <div class="publication-item">
                             <div class="publication-content">
@@ -312,7 +402,7 @@
                                 <div class="publication-details">
                                     <h3 class="publication-title">Mixels: Fabricating Interfaces using Programmable Magnetic Pixels</h3>
                                     <p class="publication-authors">Martin Nisser, Yashaswini Makaram, Lucian Covarrubias, Amadou Bah, <strong><em>Faraz Faruqi</em></strong>, Ryo Suzuki, Stefanie Mueller</p>
-                                    <p class="publication-venue"><strong>UIST 2022</strong></p>
+                                    <p class="publication-venue"><strong>ACM UIST 2022</strong></p>
                                     <p class="publication-summary">Mixels introduces programmable magnetic pixels that can be used to fabricate interactive interfaces. The system enables rapid prototyping of physical interfaces with reconfigurable magnetic properties, allowing for dynamic and adaptable user interfaces in physical computing applications.</p>
                                     <div class="publication-links">
                                         <a href="http://groups.csail.mit.edu/hcie/files/research-projects/mixels/mixels.pdf" class="pub-link pub-link-paper" target="_blank" rel="noopener noreferrer">PDF</a>
@@ -325,6 +415,83 @@
                         </div>
                     </div>
                 </div>
+                <!-- Accessibility & Inclusive Design -->
+                <div class="publication-topic-section">
+                    <h2 class="publication-topic-title collapsed" onclick="toggleTopic(this)">
+                        <span class="topic-title-text">Accessibility & Inclusive Design</span>
+                        <i class="fas fa-chevron-down topic-chevron"></i>
+                    </h2>
+                    <p class="topic-description">AI-assisted 3D design and tactile fabrication tools that broaden access for blind and low-vision creators.</p>
+                    <div class="publications-list topic-content collapsed">
+                        <div class="publication-item">
+                            <div class="publication-content">
+                                <div class="publication-image-container">
+                                    <img src="img/a11yshape.png" alt="A11yShape thumbnail" class="publication-image">
+                                </div>
+                                <div class="publication-details">
+                                    <h3 class="publication-title">A11yShape: AI-Assisted 3-D Modeling for Blind and Low-Vision Programmers</h3>
+                                    <p class="publication-authors">Zhuohao Zhang, Haichang Li, Chun Meng Yu, <strong>Faraz Faruqi</strong>, Junan Xie, Gene SH Kim, Mingming Fan, Angus Forbes, Jacob O Wobbrock, Anhong Guo, Liang He</p>
+                                    <p class="publication-venue"><strong>ACM ASSETS 2025</strong></p>
+                                    <p class="publication-summary">A11yShape is an AI-assisted 3D modeling system designed for blind and low-vision programmers. The system enables users to create and manipulate 3D models through accessible interfaces, making 3D design and fabrication more inclusive for users with visual impairments.</p>
+                                    <div class="publication-links">
+                                        <a href="https://dl.acm.org/doi/10.1145/3649954" class="pub-link pub-link-paper" target="_blank" rel="noopener noreferrer">PDF</a>
+                                        <a href="https://dl.acm.org/doi/10.1145/3649954" class="pub-link pub-link-doi" target="_blank" rel="noopener noreferrer">DOI</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Computing Education -->
+                <div class="publication-topic-section">
+                    <h2 class="publication-topic-title collapsed" onclick="toggleTopic(this)">
+                        <span class="topic-title-text">Computing Education</span>
+                        <i class="fas fa-chevron-down topic-chevron"></i>
+                    </h2>
+                    <p class="topic-description">Computing education that builds digital literacy and confidence for incarcerated learners.</p>
+                    <div class="publications-list topic-content collapsed">
+                        <div class="publication-item">
+                            <div class="publication-content">
+                                <div class="publication-details">
+                                    <h3 class="publication-title">From Prisons to Programming: Fostering Self-Efficacy via Virtual Web Design Curricula in Prisons and Jails</h3>
+                                    <p class="publication-authors">Martin Nisser, Marisa Gaetz, Andrew Fishberg, Raechel Soicher, <strong>Faraz Faruqi</strong>, Joshua Long</p>
+                                    <p class="publication-venue"><strong>ACM CHI 2024</strong></p>
+                                    <p class="publication-summary">Reports on a college-accredited virtual web design course across correctional facilities and examines its effects on students' digital literacy and self-efficacy.</p>
+                                    <div class="publication-links">
+                                        <a href="https://groups.csail.mit.edu/hcie/files/research-projects/bbb/From_Prisons_to_Programming.pdf" class="pub-link pub-link-paper" target="_blank" rel="noopener noreferrer">PDF</a>
+                                        <a href="https://doi.org/10.1145/3613904.3642717" class="pub-link pub-link-doi" target="_blank" rel="noopener noreferrer">DOI</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Natural Language Processing -->
+                <div class="publication-topic-section">
+                    <h2 class="publication-topic-title collapsed" onclick="toggleTopic(this)">
+                        <span class="topic-title-text">Natural Language Processing</span>
+                        <i class="fas fa-chevron-down topic-chevron"></i>
+                    </h2>
+                    <p class="topic-description">Earlier work on language data and computational humor classification.</p>
+                    <div class="publications-list topic-content collapsed">
+                        <div class="publication-item">
+                            <div class="publication-content">
+                                <div class="publication-details">
+                                    <h3 class="publication-title">“Is This A Joke?”: A Large Humor Classification Dataset</h3>
+                                    <p class="publication-authors"><strong>Faraz Faruqi</strong>, Manish Shrivastava</p>
+                                    <p class="publication-venue"><strong>ICON 2018</strong></p>
+                                    <p class="publication-summary">Introduces a dataset for classifying humor in online text.</p>
+                                    <div class="publication-links">
+                                        <a href="https://aclanthology.org/2018.icon-1.15/" class="pub-link pub-link-paper" target="_blank" rel="noopener noreferrer">Paper</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
             </section>
         </div>
     </main>

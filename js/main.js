@@ -36,6 +36,39 @@ document.addEventListener('DOMContentLoaded', function() {
             link.classList.remove('active');
         }
     });
+
+    const newsScroll = document.querySelector('.news-scroll');
+    if (newsScroll) {
+        const rows = newsScroll.querySelectorAll('.news-table tbody tr');
+        const newsToggle = document.querySelector('.news-toggle');
+        if (rows.length > 6) {
+            const setCollapsedHeight = () => {
+                const tableTop = newsScroll.querySelector('.news-table').getBoundingClientRect().top;
+                const seventhRowTop = rows[6].getBoundingClientRect().top;
+                newsScroll.style.height = `${Math.ceil(seventhRowTop - tableTop + 16)}px`;
+            };
+            setCollapsedHeight();
+            newsScroll.classList.add('is-collapsed');
+            rows.forEach((row, index) => { if (index >= 6) row.inert = true; });
+            newsToggle.hidden = false;
+            newsToggle.addEventListener('click', () => {
+                const expanded = newsToggle.getAttribute('aria-expanded') === 'true';
+                newsToggle.setAttribute('aria-expanded', String(!expanded));
+                newsScroll.classList.toggle('is-collapsed', expanded);
+                newsScroll.style.height = expanded ? '' : 'auto';
+                if (expanded) setCollapsedHeight();
+                rows.forEach((row, index) => { if (index >= 6) row.inert = expanded; });
+                newsToggle.innerHTML = expanded ? 'Show all news <span aria-hidden="true">↓</span>' : 'Show less <span aria-hidden="true">↑</span>';
+                if (expanded) newsScroll.closest('.news-section').scrollIntoView({ block: 'start' });
+            });
+            window.addEventListener('resize', () => {
+                if (newsScroll.classList.contains('is-collapsed')) {
+                    newsScroll.style.height = 'auto';
+                    setCollapsedHeight();
+                }
+            });
+        }
+    }
 });
 
 // Toggle topic sections
